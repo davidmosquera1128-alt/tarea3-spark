@@ -1,7 +1,7 @@
 ciudad,producto,cantidad,precio
-Bogota,Arroz,10,2000
-Medellin,Azucar,5,1500
-Cali,Arroz,8,2000
-Bogota,Azucar,12,1500
-Medellin,Arroz,7,2000
-Cali,Azucar,9,1500
+Bogota,Laptop,5,2500000
+Medellin,Celular,10,1200000
+Cali,Tablet,8,800000
+Bogota,Celular,15,1200000
+Medellin,Laptop,3,2500000
+Cali,Celular,12,1200000
