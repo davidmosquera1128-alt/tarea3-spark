@@ -1,18 +1,17 @@
 from pyspark.sql import SparkSession
-from pyspark.sql import functions as F
 
-# Crear sesión de Spark
-spark = SparkSession.builder.appName("Tarea3").getOrCreate()
+# Iniciar la sesión de Spark con un nombre personalizado
+spark = SparkSession.builder.appName("AnalisisTecnologiaDeyner").getOrCreate()
 
-# Leer archivo CSV
+# Leer el archivo de ventas tecnológicas
 df = spark.read.csv("ventas.csv", header=True, inferSchema=True)
 
-# Mostrar datos
-print("Datos del archivo:")
-df.show()
+# Título del reporte
+print("\n" + "="*45)
+print("   REPORTE DE VENTAS TECNOLÓGICAS - DEYNER   ")
+print("="*45)
 
-# Agrupar por ciudad y sumar cantidades
-print("Ventas por ciudad:")
+# Mostrar la suma de cantidades vendidas por ciudad
 df.groupBy("ciudad").sum("cantidad").show()
 
 # Finalizar sesión
